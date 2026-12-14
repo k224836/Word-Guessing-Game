@@ -1,0 +1,17 @@
+# Executables
+word_guessing_game
+word_guessing_game.exe
+*.o
+*.obj
+
+# CMake build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Generated game records
+Individual.txt
+Tournament.txt
